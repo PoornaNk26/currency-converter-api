@@ -43,6 +43,20 @@ Successful response:
 - Moq
 - Swagger
 
+## Prerequisites
+
+Install the .NET 8 SDK or newer:
+
+```bash
+dotnet --version
+```
+
+If this command says `dotnet: command not found`, install the SDK from:
+
+```text
+https://dotnet.microsoft.com/download
+```
+
 ## Folder Structure
 
 ```text
